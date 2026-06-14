@@ -1,5 +1,3 @@
-CS306 Project Phase 4 - Group 56
-------------------
 # Social-Movie-Review-and-Rating-Database-System
 A full-stack social movie review and rating web application featuring SQL-based database automation (triggers and stored procedures) and a MongoDB-backed support ticket system. Built with PHP and XAMPP, this project demonstrates seamless relational and NoSQL database integration.
 
@@ -61,29 +59,29 @@ Yiğit Keskin:
   - Stored Procedure 3: sp_add_review (add review with full validation)
 
 
-File Structure
---------------
+### File Structure
 
-Scripts/
-  user/
-    index.php             -- User homepage listing triggers and procedures
-    db_connect.php        -- MySQL connection
-    mongo_connect.php     -- MongoDB connection
-    trigger1.php          -- Trigger 1 page (Çağan)
-    trigger2.php          -- Trigger 2 page (Mikail)
-    trigger3.php          -- Trigger 3 page (Yiğit)
-    procedure1.php        -- Stored Procedure 1 (Çağan)
-    procedure2.php        -- Stored Procedure 2 (Mikail)
-    procedure3.php        -- Stored Procedure 3 (Yiğit)
-    tickets.php           -- Ticket list page
-    create_ticket.php     -- Ticket creation page
-    ticket_detail.php     -- Ticket detail + add comments
-    composer.json
-  admin/
-    index.php             -- Admin homepage (lists ALL active tickets)
-    mongo_connect.php     -- MongoDB connection
-    ticket_detail.php     -- Admin ticket detail (deactivate + comment as admin)
-    composer.json
-
-SQLDump.sql               -- Full schema + mock data + triggers + stored procedures
-Report.pdf                -- Phase 4 report (to be generated)
+```text
+social-movie-review-system/
+├── Scripts/
+│   ├── user/
+│   │   ├── admin/
+│   │   │   ├── index.php             # Admin homepage (lists ALL active tickets)
+│   │   │   ├── mongo_connect.php     # MongoDB connection
+│   │   │   ├── ticket_detail.php     # Admin ticket detail & resolution
+│   │   │   └── composer.json
+│   │   ├── index.php                 # User homepage
+│   │   ├── db_connect.php            # MySQL connection
+│   │   ├── mongo_connect.php         # MongoDB connection
+│   │   ├── trigger1.php              # Trigger 1 (Çağan)
+│   │   ├── trigger2.php              # Trigger 2 (Mikail)
+│   │   ├── trigger3.php              # Trigger 3 (Yiğit)
+│   │   ├── procedure1.php            # Stored Procedure 1 (Çağan)
+│   │   ├── procedure2.php            # Stored Procedure 2 (Mikail)
+│   │   ├── procedure3.php            # Stored Procedure 3 (Yiğit)
+│   │   ├── tickets.php               # Ticket list page
+│   │   ├── create_ticket.php         # Ticket creation page
+│   │   ├── ticket_detail.php         # Ticket detail & comments
+│   │   └── composer.json
+├── SQLDump.sql                       # Full DB schema, triggers & procedures
+└── Report.pdf                        # Project documentation
